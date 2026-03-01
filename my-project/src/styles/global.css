@@ -1,0 +1,38 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  overflow-x: hidden; /* 🔥 width kengayib ketmasligi uchun */
+  font-family: Inter, sans-serif;
+  background: #fafafa;
+}
+.app-layout {
+  display: flex;
+  flex-direction: column;
+}
+
+::-webkit-scrollbar {
+  width: 0px;
+  height: 0px;
+}
+html {
+  scrollbar-width: none;
+}
+
+/* IE eski */
+body {
+  -ms-overflow-style: none;
+}
+.desc {
+  font-size: 15px;
+  color: #555;
+  line-height: 1.6;
+
+  display: -webkit-box;
+  -webkit-line-clamp: 3;   /* 🔥 3 qatordan keyin kesadi */
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}

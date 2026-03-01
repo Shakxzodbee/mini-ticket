@@ -1,0 +1,172 @@
+/* ========================= */
+/* EVENTS PAGE */
+/* ========================= */
+
+.events-page {
+  padding: 20px 80px;
+  background: #f8f8f8;
+}
+
+.events-page h1 {
+  font-size: 36px;
+  font-weight: 600;
+  margin-bottom: 60px;
+  letter-spacing: 1px;
+}
+
+/* GRID */
+.events-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 50px;
+}
+
+/* ========================= */
+/* EVENT CARD */
+/* ========================= */
+
+.event-card {
+  background: #ffffff;
+  border-radius: 18px;
+  overflow: hidden;
+  cursor: pointer;
+  transition: all 0.4s ease;
+  box-shadow: 0 10px 35px rgba(0, 0, 0, 0.05);
+  border: 1px solid #f0f0f0;
+}
+
+.event-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.12);
+}
+
+/* IMAGE */
+.card-image {
+  position: relative;
+  height: 260px;
+  overflow: hidden;
+}
+
+.card-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.8s ease;
+}
+
+.event-card:hover .card-image img {
+  transform: scale(1.05);
+}
+
+/* Soft overlay (premium) */
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to bottom,
+      rgba(0, 0, 0, 0.1),
+      rgba(0, 0, 0, 0.35));
+  transition: 0.4s ease;
+}
+
+.event-card:hover .overlay {
+  background: linear-gradient(to bottom,
+      rgba(0, 0, 0, 0.15),
+      rgba(0, 0, 0, 0.45));
+}
+
+/* BOOK BUTTON */
+.book-btn {
+  position: absolute;
+  right: 20px;
+  bottom: 20px;
+  background: #f7931e;
+  border: none;
+  padding: 12px 26px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 8px 20px rgba(247, 147, 30, 0.3);
+}
+
+.book-btn:hover {
+  background: #e67e00;
+  transform: translateY(-3px);
+  box-shadow: 0 14px 28px rgba(247, 147, 30, 0.4);
+}
+
+/* CONTENT */
+.card-content {
+  padding: 28px;
+}
+
+.card-content h3 {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 12px;
+  letter-spacing: 0.5px;
+}
+
+.date {
+  font-size: 14px;
+  color: #888;
+  margin-bottom: 14px;
+}
+
+.desc {
+  font-size: 15px;
+  color: #444;
+  line-height: 1.6;
+}
+
+/* ========================= */
+/* RESPONSIVE */
+/* ========================= */
+
+@media (max-width: 768px) {
+  .events-page {
+    padding: 60px 25px;
+  }
+
+  .events-grid {
+    gap: 30px;
+  }
+
+  .card-image {
+    height: 220px;
+  }
+}
+
+.desc {
+  font-size: 15px;
+  color: #555;
+  line-height: 1.6;
+  overflow: hidden;
+  transition: all 0.4s ease;
+
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+}
+
+/* Expanded holatda limit olib tashlanadi */
+.desc.expanded {
+  -webkit-line-clamp: unset;
+  display: block;
+}
+
+/* Show more button */
+.toggle-text {
+  display: inline-block;
+  margin-top: 10px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #f7931e;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.toggle-text:hover {
+  color: #e67e00;
+}
